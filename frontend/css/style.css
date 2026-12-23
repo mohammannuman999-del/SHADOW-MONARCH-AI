@@ -307,3 +307,91 @@ footer {
   .agent p { font-size: 11px; }
   .quick-grid { gap: 9px; }
 }
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-logo {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.crown img {
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 22px rgba(145, 77, 255, .55));
+}
+
+/* MONARCH ELITE AGENT CARDS */
+.agent {
+  position: relative;
+  overflow: hidden;
+  min-height: 190px;
+  background:
+    radial-gradient(circle at top right, rgba(145,77,255,.16), transparent 55%),
+    linear-gradient(145deg, #211438, #100b1b);
+  border: 1px solid rgba(174,120,255,.25);
+  box-shadow: 0 8px 25px rgba(0,0,0,.22);
+}
+
+.agent::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #7131c5, #c6a2ff);
+  opacity: .8;
+}
+
+.agent:hover {
+  border-color: #a66cff;
+  box-shadow: 0 0 25px rgba(145,77,255,.2);
+}
+
+.agent-icon {
+  box-shadow: 0 0 18px rgba(145,77,255,.2);
+  border: 1px solid rgba(198,162,255,.2);
+}
+
+.agent h3 {
+  color: #e8d6ff;
+  margin-top: 17px;
+}
+
+.agent p {
+  line-height: 1.6;
+}
+
+.agent > span {
+  display: inline-block;
+  margin-top: 9px;
+  padding: 6px 9px;
+  background: rgba(145,77,255,.12);
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+@media(max-width:600px) {
+  .sidebar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .brand {
+    grid-column: 1 / -1;
+  }
+
+  .nav {
+    padding: 9px 5px;
+    font-size: 11px;
+    text-align: center;
+  }
+}

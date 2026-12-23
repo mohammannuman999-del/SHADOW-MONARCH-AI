@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.backup
+.env
+.env.*
+!.env.example
+data/*.json
+node_modules/
+build/
+dist/
+*.apk
